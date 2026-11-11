@@ -2,7 +2,7 @@
 <h1 align="center">ForeverCrypt</h1>
 <p align="center"><b>Quantum-resistant chat, in any app.</b></p>
 <p align="center">Encrypted Messaging · Windows 10/11 · x64 · ~2 MB · Free for personal use</p>
-<p align="center"><a href="https://github.com/tapatchUSA/ForeverCrypt/releases/latest"><b>⬇ Download ForeverCrypt 1.0.5</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/forevercrypt/">tapatch.com/tools/forevercrypt</a></p>
+<p align="center"><a href="https://github.com/tapatchUSA/ForeverCrypt/releases/latest"><b>⬇ Download ForeverCrypt 1.0.6</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/forevercrypt/">tapatch.com/tools/forevercrypt</a></p>
 
 <p align="center">
 <img src="screenshots/forevercrypt-v1.0.0-chat.png" alt="ForeverCrypt — Encrypted conversation, laid out like a chat"><br>
@@ -45,15 +45,16 @@ No accounts, no servers, no telemetry. ForeverCrypt never connects to anything �
 
 - Windows 10/11 only. Security depends on verifying your friend's key fingerprint out of band (e.g. read it aloud on a call) so a pasted key can't be an impostor's. In 1.0 the private key is stored unencrypted in your user profile — a passphrase lock for it is the top item for the next release. ForeverCrypt encrypts the message text; it can't hide from the app you paste codes into who you're talking to.
 
-## What's new in 1.0.5
+## What's new in 1.0.6
 
-- The green dot when you're connected, the 1 and 2 step numbers and the arrows no longer show as empty boxes
+- Now opens in virtual machines, Remote Desktop and on PCs without a graphics driver: it switches to Direct3D 12 when OpenGL doesn't work
+- If the window still can't open, a message says why instead of the app closing without a word
 
 Release notes for every version are on the [Releases](https://github.com/tapatchUSA/ForeverCrypt/releases) page and in [release-notes/](release-notes/).
 
 ## Install
 
-1. Download **ForeverCrypt-Setup-1.0.5.exe** from the [latest release](https://github.com/tapatchUSA/ForeverCrypt/releases/latest) or from [tapatch.com](https://tapatch.com/tools/forevercrypt/).
+1. Download **ForeverCrypt-Setup-1.0.6.exe** from the [latest release](https://github.com/tapatchUSA/ForeverCrypt/releases/latest) or from [tapatch.com](https://tapatch.com/tools/forevercrypt/).
 2. Run it. The installer and the app come in 10 languages.
 3. Accept the Terms of Service on first launch.
 
@@ -70,6 +71,7 @@ scoop install tapatch/forevercrypt
 
 | Version | Released | Installer | VirusTotal | SHA-256 |
 |---|---|---|---|---|
+| [1.0.6](https://github.com/tapatchUSA/ForeverCrypt/releases/tag/v1.0.6) | 2026-11-11 | [ForeverCrypt-Setup-1.0.6.exe](https://github.com/tapatchUSA/ForeverCrypt/releases/download/v1.0.6/ForeverCrypt-Setup-1.0.6.exe) | [1 / 71](https://www.virustotal.com/gui/file/dde81c2635b2f67a65f0b0354fce2580d144b75e9f784e27751fc2f23135dc75/detection) | `dde81c2635b2f67a…` |
 | [1.0.5](https://github.com/tapatchUSA/ForeverCrypt/releases/tag/v1.0.5) | 2026-11-07 | [ForeverCrypt-Setup-1.0.5.exe](https://github.com/tapatchUSA/ForeverCrypt/releases/download/v1.0.5/ForeverCrypt-Setup-1.0.5.exe) | [2 / 70](https://www.virustotal.com/gui/file/887f4c6df6d308270ac69fb9d7f97732586898662082b07be12ef8724ca82db6/detection) | `887f4c6df6d30827…` |
 | [1.0.4](https://github.com/tapatchUSA/ForeverCrypt/releases/tag/v1.0.4) | 2026-11-05 | [ForeverCrypt-Setup-1.0.4.exe](https://github.com/tapatchUSA/ForeverCrypt/releases/download/v1.0.4/ForeverCrypt-Setup-1.0.4.exe) | [2 / 70](https://www.virustotal.com/gui/file/650cd3f99f4ed095c35ec3a72b1cc862953bf535907683e37f79042834079c42/detection) | `650cd3f99f4ed095…` |
 | [1.0.3](https://github.com/tapatchUSA/ForeverCrypt/releases/tag/v1.0.3) | 2026-10-17 | [ForeverCrypt-Setup-1.0.3.exe](https://github.com/tapatchUSA/ForeverCrypt/releases/download/v1.0.3/ForeverCrypt-Setup-1.0.3.exe) | [1 / 71](https://www.virustotal.com/gui/file/9ce6c76f897415de7e36ed8c89782f384a576f08cb97f52da5dc627b906181b2/detection) | `9ce6c76f897415de…` |
@@ -79,11 +81,11 @@ scoop install tapatch/forevercrypt
 
 ## Security
 
-Every installer is scanned on VirusTotal before release. ForeverCrypt 1.0.5: **2 / 70** engines flag it · [view report](https://www.virustotal.com/gui/file/887f4c6df6d308270ac69fb9d7f97732586898662082b07be12ef8724ca82db6/detection)
+Every installer is scanned on VirusTotal before release. ForeverCrypt 1.0.6: **1 / 71** engines flag it · [view report](https://www.virustotal.com/gui/file/dde81c2635b2f67a65f0b0354fce2580d144b75e9f784e27751fc2f23135dc75/detection)
 
 **SHA-256**
 ```
-887f4c6df6d308270ac69fb9d7f97732586898662082b07be12ef8724ca82db6
+dde81c2635b2f67a65f0b0354fce2580d144b75e9f784e27751fc2f23135dc75
 ```
 
 ## Built with
