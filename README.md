@@ -16,6 +16,8 @@
 
 ForeverCrypt turns any chat box into an encrypted one. You and a friend swap public keys once, then lock each message to each other and paste the short FC1.… code wherever you already talk. Only the private key on each PC can open a message — not the app, not Discord, not someone who merely downloaded ForeverCrypt. Under the hood it uses ML-KEM-768 (NIST FIPS 203, post-quantum) to exchange a one-time secret to the recipient's key, then seals the text with XChaCha20-Poly1305. Your keypair is generated locally, the private half never leaves your machine, and a built-in Walkthrough explains the whole idea in plain language. 100% offline.
 
+[![Watch on YouTube](https://img.youtube.com/vi/7PJtjNoZU98/hqdefault.jpg)](https://www.youtube.com/watch?v=7PJtjNoZU98)
+
 ## Features
 
 Real post-quantum cryptography, wrapped in something you can hand to anyone.
