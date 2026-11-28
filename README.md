@@ -2,7 +2,7 @@
 <h1 align="center">ForeverCrypt</h1>
 <p align="center"><b>Quantum-resistant chat, in any app.</b></p>
 <p align="center">Encrypted Messaging · Windows 10/11 · x64 · ~2 MB · Free for personal use</p>
-<p align="center"><a href="https://github.com/tapatchUSA/ForeverCrypt/releases/latest"><b>⬇ Download ForeverCrypt 1.0.6</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/forevercrypt/">tapatch.com/tools/forevercrypt</a></p>
+<p align="center"><a href="https://github.com/tapatchUSA/ForeverCrypt/releases/latest"><b>⬇ Download ForeverCrypt 1.0.7</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/forevercrypt/">tapatch.com/tools/forevercrypt</a></p>
 
 <p align="center">
 <img src="screenshots/forevercrypt-v1.0.0-chat.png" alt="ForeverCrypt — Encrypted conversation, laid out like a chat"><br>
@@ -47,16 +47,17 @@ No accounts, no servers, no telemetry. ForeverCrypt never connects to anything �
 
 - Windows 10/11 only. Security depends on verifying your friend's key fingerprint out of band (e.g. read it aloud on a call) so a pasted key can't be an impostor's. In 1.0 the private key is stored unencrypted in your user profile — a passphrase lock for it is the top item for the next release. ForeverCrypt encrypts the message text; it can't hide from the app you paste codes into who you're talking to.
 
-## What's new in 1.0.6
+## What's new in 1.0.7
 
-- Now opens in virtual machines, Remote Desktop and on PCs without a graphics driver: it switches to Direct3D 12 when OpenGL doesn't work
-- If the window still can't open, a message says why instead of the app closing without a word
+- Same font and text sizes as the other TAPATCH apps, so most text is a little bigger
+- New UI size in 🎨 → Size and window: text, buttons and panels get bigger or smaller together (60–200%). Ctrl + and Ctrl − work too, Ctrl 0 goes back to 100%
+- The window opens where you left it, on the same screen and at the same size. Or pick Full screen under When the window opens
 
 Release notes for every version are on the [Releases](https://github.com/tapatchUSA/ForeverCrypt/releases) page and in [release-notes/](release-notes/).
 
 ## Install
 
-1. Download **ForeverCrypt-Setup-1.0.6.exe** from the [latest release](https://github.com/tapatchUSA/ForeverCrypt/releases/latest) or from [tapatch.com](https://tapatch.com/tools/forevercrypt/).
+1. Download **ForeverCrypt-Setup-1.0.7.exe** from the [latest release](https://github.com/tapatchUSA/ForeverCrypt/releases/latest) or from [tapatch.com](https://tapatch.com/tools/forevercrypt/).
 2. Run it. The installer and the app come in 10 languages.
 3. Accept the Terms of Service on first launch.
 
@@ -73,6 +74,7 @@ scoop install tapatch/forevercrypt
 
 | Version | Released | Installer | VirusTotal | SHA-256 |
 |---|---|---|---|---|
+| [1.0.7](https://github.com/tapatchUSA/ForeverCrypt/releases/tag/v1.0.7) | 2026-11-27 | [ForeverCrypt-Setup-1.0.7.exe](https://github.com/tapatchUSA/ForeverCrypt/releases/download/v1.0.7/ForeverCrypt-Setup-1.0.7.exe) | [2 / 68](https://www.virustotal.com/gui/file/424ef3ff9cb37b327a5e30c71e7b09f65562e14d06e83cd43cfcc7fcec4466b6/detection) | `424ef3ff9cb37b32…` |
 | [1.0.6](https://github.com/tapatchUSA/ForeverCrypt/releases/tag/v1.0.6) | 2026-11-11 | [ForeverCrypt-Setup-1.0.6.exe](https://github.com/tapatchUSA/ForeverCrypt/releases/download/v1.0.6/ForeverCrypt-Setup-1.0.6.exe) | [1 / 71](https://www.virustotal.com/gui/file/dde81c2635b2f67a65f0b0354fce2580d144b75e9f784e27751fc2f23135dc75/detection) | `dde81c2635b2f67a…` |
 | [1.0.5](https://github.com/tapatchUSA/ForeverCrypt/releases/tag/v1.0.5) | 2026-11-07 | [ForeverCrypt-Setup-1.0.5.exe](https://github.com/tapatchUSA/ForeverCrypt/releases/download/v1.0.5/ForeverCrypt-Setup-1.0.5.exe) | [2 / 70](https://www.virustotal.com/gui/file/887f4c6df6d308270ac69fb9d7f97732586898662082b07be12ef8724ca82db6/detection) | `887f4c6df6d30827…` |
 | [1.0.4](https://github.com/tapatchUSA/ForeverCrypt/releases/tag/v1.0.4) | 2026-11-05 | [ForeverCrypt-Setup-1.0.4.exe](https://github.com/tapatchUSA/ForeverCrypt/releases/download/v1.0.4/ForeverCrypt-Setup-1.0.4.exe) | [2 / 70](https://www.virustotal.com/gui/file/650cd3f99f4ed095c35ec3a72b1cc862953bf535907683e37f79042834079c42/detection) | `650cd3f99f4ed095…` |
@@ -83,11 +85,11 @@ scoop install tapatch/forevercrypt
 
 ## Security
 
-Every installer is scanned on VirusTotal before release. ForeverCrypt 1.0.6: **1 / 71** engines flag it · [view report](https://www.virustotal.com/gui/file/dde81c2635b2f67a65f0b0354fce2580d144b75e9f784e27751fc2f23135dc75/detection)
+Every installer is scanned on VirusTotal before release. ForeverCrypt 1.0.7: **2 / 68** engines flag it · [view report](https://www.virustotal.com/gui/file/424ef3ff9cb37b327a5e30c71e7b09f65562e14d06e83cd43cfcc7fcec4466b6/detection)
 
 **SHA-256**
 ```
-dde81c2635b2f67a65f0b0354fce2580d144b75e9f784e27751fc2f23135dc75
+424ef3ff9cb37b327a5e30c71e7b09f65562e14d06e83cd43cfcc7fcec4466b6
 ```
 
 ## Built with
