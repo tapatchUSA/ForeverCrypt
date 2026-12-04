@@ -114,7 +114,7 @@ Rust · egui · eframe · ML-KEM-768 · XChaCha20-Poly1305 · Ed25519
 
 ## License
 
-Free for personal use. Business or commercial use requires a paid license (see [tapatch.com/terms](https://tapatch.com/terms/)). Full terms: [tapatch.com/terms/software](https://tapatch.com/terms/software/).
+Free for personal use. Business or commercial use requires a paid license (see [tapatch.com/terms](https://tapatch.com/terms/)). Full terms: [tapatch.com/terms/software](https://tapatch.com/terms/software/). Summary: [LICENSE](LICENSE).
 
 This repository holds the official installers and release notes.
 
